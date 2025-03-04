@@ -37,6 +37,7 @@ First I run `sudo apt dist-upgrade`
       export PATH=$PATH:$ANDROID_HOME/emulator
       export PATH=$PATH:$ANDROID_HOME/platform-tools
       ```
+      And run `source ~/.bashrc`
     * To activate KVM acceleration I followed https://help.ubuntu.com/community/KVM/Installation
       ```sh    
       $ sudo apt install cpu-checker
