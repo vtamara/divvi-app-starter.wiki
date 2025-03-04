@@ -1,7 +1,7 @@
 
 Using Ubuntu 24.10 on amd64:
 
-Frist I run `sudo apt dist-upgrade`
+First I run `sudo apt dist-upgrade`
 
 * I followed the instructions of https://docs.divvi.xyz/mobile-framework/divvi-mobile/getting-started
   * I followed "Expo's interactive setup guide" chossing "Android Device", "Development build", disabled "Build with Expo Application Services (EAS)"  and Linux.
@@ -20,6 +20,6 @@ Frist I run `sudo apt dist-upgrade`
       $ javac --version
       javac 23.0.2
 
-
+    * To install Android Studio I downloaded the most recent binaries for Linux from https://developer.android.com/studio?hl=es-419 unzipped them and moved them to `/usr/local/`
 
 
