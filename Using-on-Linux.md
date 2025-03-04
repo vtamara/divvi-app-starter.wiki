@@ -49,7 +49,8 @@ I followed all the instruction on my Ubuntu 24.10 on a Ryzen 5 4600G, 16GB in RA
       $ sudo reboot
       ```
   * From the app directory I run `yarn android`, it launched the Android emulator.  However the compilation of the app failed with:
-  ```
+
+```
 FAILURE: Build failed with an exception.
 
 * What went wrong:
