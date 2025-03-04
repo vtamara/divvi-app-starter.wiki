@@ -1,5 +1,5 @@
 
-I followed all the instruction on my Ubuntu 24.10 on amd64, and some of them also on a codespace of github of my fork of divvi-app-starter.
+I followed all the instruction on my Ubuntu 24.10 on a Ryzen 5 4600G, 16GB in RAM and 100G in Disk available, and some of them also on a codespace of github of my fork of divvi-app-starter.
 
 First I run `sudo apt dist-upgrade`
 
@@ -49,7 +49,7 @@ First I run `sudo apt dist-upgrade`
       $ sudo adduser `id -un` kvm
       $ sudo reboot
       ```
-    
+  * From the app directory I run `yarn android`, it launched the Android emulator --although I couldn't see the app.  
 
 
 
