@@ -1,8 +1,7 @@
 
 I followed all the instruction on my Ubuntu 24.10 on a Ryzen 5 4600G, 16GB in RAM and 100G in Disk available, and some of them also on a codespace of github of my fork of divvi-app-starter.
 
-First I run `sudo apt dist-upgrade`
-
+* First I run `sudo apt dist-upgrade`
 * I followed the instructions of https://docs.divvi.xyz/mobile-framework/divvi-mobile/getting-started
   * I followed "Expo's interactive setup guide" chossing "Android Device", "Development build", disabled "Build with Expo Application Services (EAS)"  and Linux.
     * I followed the "instructions from the Watchman documentation" <https://facebook.github.io/watchman/docs/install#linux> but since I couldn't find .deb binaries for the latest release I followed instructions to use homebrew:
