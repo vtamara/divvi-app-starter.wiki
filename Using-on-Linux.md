@@ -1,0 +1,22 @@
+
+Using Ubuntu 24.10 on amd64:
+
+sudo apt dist-upgrade
+
+Following the instructions of https://docs.divvi.xyz/mobile-framework/divvi-mobile/getting-started
+
+I followed "Expo's interactive setup guide" chossing "Android Device", "Development build", disabled "Build with Expo Application Services (EAS)"  and Linux.
+
+I followed the "instructions from the Watchman documentation" <https://facebook.github.io/watchman/docs/install#linux> but since I couldn't find .deb binaries for the latest release I followed instructions to use homebrew
+
+I run the script as shown at https://brew.sh/ and did the instruction presented to add to .bashrc
+
+brew update
+brew install watchman
+
+$ watchman version
+version: 2025.02.17.00
+
+
+
+
