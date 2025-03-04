@@ -1,5 +1,5 @@
 
-I followd the instruction in my Ubuntu 24.10 on amd64 as well as on a codespace of github of my fork of divvi-app-starter.
+I followed all the instruction on my Ubuntu 24.10 on amd64, and some of them also on a codespace of github of my fork of divvi-app-starter.
 
 First I run `sudo apt dist-upgrade`
 
