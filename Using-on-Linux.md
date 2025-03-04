@@ -29,7 +29,7 @@ First I run `sudo apt dist-upgrade`
       ```sh
       $ tar xvfz android-studio-2024.2.2.13-linux.tar.gz
       $ sudo mv android-studio /usr/local/
-      $ /usr/local/android-studio/bin/studio.sh 
+      $ /usr/local/android-studio/bin/studio
       ```
     * To activate KVM acceleration I followed https://help.ubuntu.com/community/KVM/Installation
       ```sh    
@@ -40,6 +40,7 @@ First I run `sudo apt dist-upgrade`
       $ sudo apt-get install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils
       $ sudo adduser `id -un` libvirt
       $ sudo adduser `id -un` kvm
+      $ sudo reboot
       ```
     
 
