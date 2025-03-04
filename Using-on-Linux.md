@@ -31,6 +31,12 @@ First I run `sudo apt dist-upgrade`
       $ sudo mv android-studio /usr/local/
       $ /usr/local/android-studio/bin/studio
       ```
+      After it completed installation I added to `~/.bashrc`:
+      ```sh
+      export ANDROID_HOME=/home/vtamara/Android/Sdk
+      export PATH=$PATH:$ANDROID_HOME/emulator
+      export PATH=$PATH:$ANDROID_HOME/platform-tools
+      ```
     * To activate KVM acceleration I followed https://help.ubuntu.com/community/KVM/Installation
       ```sh    
       $ sudo apt install cpu-checker
