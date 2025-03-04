@@ -1,5 +1,5 @@
 
-I tried with Ubuntu 24.10 running on an Intel Core i5-8265U, 16GB in RAM and 100G of SDD available.
+I'm using Ubuntu 24.10 running on an Intel Core i5-8265U, 16GB in RAM and 100G of SDD available.
 
 * First I run `sudo apt dist-upgrade`
 * I followed the instructions of https://docs.divvi.xyz/mobile-framework/divvi-mobile/getting-started
