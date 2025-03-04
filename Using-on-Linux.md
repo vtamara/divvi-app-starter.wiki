@@ -8,11 +8,17 @@ Frist I run `sudo apt dist-upgrade`
     * I followed the "instructions from the Watchman documentation" <https://facebook.github.io/watchman/docs/install#linux> but since I couldn't find .deb binaries for the latest release I followed instructions to use homebrew:
       * I run the script as shown at https://brew.sh/ and did the instruction presented to add to .bashrc
        
-        brew update
-        brew install watchman
+        $ brew update
+        $ brew install watchman
 
         $ watchman version
         version: 2025.02.17.00
+
+    * To install OpenJDK from Ubuntu packages I run
+
+      $ sudo apt install openjdk-23-jdk
+      $ javac --version
+      javac 23.0.2
 
 
 
