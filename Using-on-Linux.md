@@ -71,8 +71,7 @@ Could not determine the dependencies of task ':app:compileDebugJavaWithJavac'.
                   - Provides attribute 'com.android.build.api.attributes.ProductFlavor:react-native-camera' with value 'general' but the consumer didn't ask for it
                   - Provides attribute 'com.android.build.gradle.internal.attributes.VariantAttr' with value 'generalDebug' but the consumer didn't ask for it
                   - Provides attribute 'react-native-camera' with value 'general' but the consumer didn't ask for it
-          - Variant 'mlkitDebugApiElements' capability 'BancoCCOP:react-native-camera:unspecified' declares a component for use during compile-time, as well as 
-attribute 'com.android.build.api.attributes.AgpVersionAttr' with value '8.6.0', attribute 'com.android.build.api.attributes.BuildTypeAttr' with value 'debug':
+          - Variant 'mlkitDebugApiElements' capability 'BancoCCOP:react-native-camera:unspecified' declares a component for use during compile-time, as well as attribute 'com.android.build.api.attributes.AgpVersionAttr' with value '8.6.0', attribute 'com.android.build.api.attributes.BuildTypeAttr' with value 'debug':
               - Unmatched attributes:
                   - Doesn't say anything about its component category (required a library)
                   - Doesn't say anything about its target Java environment (preferred optimized for Android)
