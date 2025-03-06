@@ -1,6 +1,6 @@
 
 ```
-yarn create expo --template https://github.com/divvi-xyz/divvi-app-starter BancoCCOP
+yarn create expo --template https://github.com/divvi-xyz/divvi-app-starter b1
 ```
 
 I'm using Ubuntu 24.10 running on an Intel Core i5-8265U, 16GB in RAM and 100G of SDD available.
