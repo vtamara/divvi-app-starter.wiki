@@ -89,14 +89,14 @@ Could not determine the dependencies of task ':app:compileDebugJavaWithJavac'.
 > Get more help at https://help.gradle.org.
 ```
 
----
+----
 
 Following advice on discord from Tomm uninstalled OpenJDK-23 with
-sudo apt remove openjdk-23-jdk
+`sudo apt remove openjdk-23-jdk`
 
 
 And added OpenJDK-17 with:
-sudo apt install openjdk-17-jdk
+`sudo apt install openjdk-17-jdk`
 
 
 After that running `yarn android` starts the emulator and begins compilation but fails with same problem:
