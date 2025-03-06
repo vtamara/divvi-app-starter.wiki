@@ -89,6 +89,46 @@ Could not determine the dependencies of task ':app:compileDebugJavaWithJavac'.
 > Get more help at https://help.gradle.org.
 ```
 
+---
+
+Following advice on discord from Tomm uninstalled OpenJDK-23 with
+sudo apt remove openjdk-23-jdk
 
 
+And added OpenJDK-17 with:
+sudo apt install openjdk-17-jdk
+
+
+After that running `yarn android` starts the emulator and begins compilation but fails with same problem:
+
+```
+* What went wrong:
+Could not determine the dependencies of task ':app:compileDebugJavaWithJavac'.
+> Could not resolve all dependencies for configuration ':app:debugCompileClasspath'.
+   > Could not resolve project :react-native-camera.
+     Required by:
+         project :app
+      > The consumer was configured to find a library for use during compile-time, preferably optimized for Android, as well as attribute 'com.android.build.api.attributes.AgpVersionAttr' with value '8.6.0', attribute 'com.android.build.api.attributes.BuildTypeAttr' with value 'debug', attribute 'org.jetbrains.kotlin.platform.type' with value 'androidJvm'. However we cannot choose between the following variants of project :react-native-camera:
+          - generalDebugApiElements
+          - mlkitDebugApiElements
+        All of them match the consumer attributes:
+          - Variant 'generalDebugApiElements' capability 'BancoCCOP:react-native-camera:unspecified' declares a component for use during compile-time, as well as attribute 'com.android.build.api.attributes.AgpVersionAttr' with value '8.6.0', attribute 'com.android.build.api.attributes.BuildTypeAttr' with value 'debug':
+              - Unmatched attributes:
+                  - Doesn't say anything about its component category (required a library)
+                  - Doesn't say anything about its target Java environment (preferred optimized for Android)
+                  - Doesn't say anything about org.jetbrains.kotlin.platform.type (required 'androidJvm')
+                  - Provides attribute 'com.android.build.api.attributes.ProductFlavor:react-native-camera' with value 'general' but the consumer didn't ask for it
+                  - Provides attribute 'com.android.build.gradle.internal.attributes.VariantAttr' with value 'generalDebug' but the consumer didn't ask for it
+                  - Provides attribute 'react-native-camera' with value 'general' but the consumer didn't ask for it
+          - Variant 'mlkitDebugApiElements' capability 'BancoCCOP:react-native-camera:unspecified' declares a component for use during compile-time, as well as attribute 'com.android.build.api.attributes.AgpVersionAttr' with value '8.6.0', attribute 'com.android.build.api.attributes.BuildTypeAttr' with value 'debug':
+              - Unmatched attributes:
+                  - Doesn't say anything about its component category (required a library)
+                  - Doesn't say anything about its target Java environment (preferred optimized for Android)
+                  - Doesn't say anything about org.jetbrains.kotlin.platform.type (required 'androidJvm')
+                  - Provides attribute 'com.android.build.api.attributes.ProductFlavor:react-native-camera' with value 'mlkit' but the consumer didn't ask for it
+                  - Provides attribute 'com.android.build.gradle.internal.attributes.VariantAttr' with value 'mlkitDebug' but the consumer didn't ask for it
+                  - Provides attribute 'react-native-camera' with value 'mlkit' but the consumer didn't ask for it
+
+
+```
 
